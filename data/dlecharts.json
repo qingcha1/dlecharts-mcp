@@ -1,0 +1,3396 @@
+{
+ "generated": "2026-12-22",
+ "chart_week": "2026-12-21",
+ "categories": [
+  {
+   "id": "word-games",
+   "name": "Words",
+   "count": 61,
+   "page_url": "https://dlecharts.com/games/words"
+  },
+  {
+   "id": "trivia-games",
+   "name": "Trivia",
+   "count": 30,
+   "page_url": "https://dlecharts.com/games/trivia"
+  },
+  {
+   "id": "math-games",
+   "name": "Math",
+   "count": 2,
+   "page_url": "https://dlecharts.com/games"
+  },
+  {
+   "id": "logic-games",
+   "name": "Logic",
+   "count": 14,
+   "page_url": "https://dlecharts.com/games"
+  },
+  {
+   "id": "food-games",
+   "name": "Food",
+   "count": 2,
+   "page_url": "https://dlecharts.com/games"
+  },
+  {
+   "id": "cryptic-crosswords",
+   "name": "Crosswords",
+   "count": 1,
+   "page_url": "https://dlecharts.com/games"
+  },
+  {
+   "id": "geography-games",
+   "name": "Geography",
+   "count": 21,
+   "page_url": "https://dlecharts.com/games/geography"
+  },
+  {
+   "id": "weird-games",
+   "name": "Weird",
+   "count": 1,
+   "page_url": "https://dlecharts.com/games"
+  },
+  {
+   "id": "visual-games",
+   "name": "Visual",
+   "count": 10,
+   "page_url": "https://dlecharts.com/games"
+  },
+  {
+   "id": "sports-games",
+   "name": "Sports",
+   "count": 2,
+   "page_url": "https://dlecharts.com/games"
+  },
+  {
+   "id": "movies-and-tv-games",
+   "name": "Movies & TV",
+   "count": 3,
+   "page_url": "https://dlecharts.com/games"
+  },
+  {
+   "id": "animal-games",
+   "name": "Animals",
+   "count": 2,
+   "page_url": "https://dlecharts.com/games"
+  },
+  {
+   "id": "estimation",
+   "name": "Estimation",
+   "count": 8,
+   "page_url": "https://dlecharts.com/games"
+  },
+  {
+   "id": "music-games",
+   "name": "Music",
+   "count": 3,
+   "page_url": "https://dlecharts.com/games"
+  },
+  {
+   "id": "board-and-card-games",
+   "name": "Board & cards",
+   "count": 3,
+   "page_url": "https://dlecharts.com/games"
+  },
+  {
+   "id": "arcade-games",
+   "name": "Arcade",
+   "count": 2,
+   "page_url": "https://dlecharts.com/games"
+  },
+  {
+   "id": "word-search",
+   "name": "Word search",
+   "count": 1,
+   "page_url": "https://dlecharts.com/games"
+  },
+  {
+   "id": "fandom-games",
+   "name": "Fandom",
+   "count": 3,
+   "page_url": "https://dlecharts.com/games"
+  },
+  {
+   "id": "other",
+   "name": "Other",
+   "count": 2,
+   "page_url": "https://dlecharts.com/games"
+  },
+  {
+   "id": "pop-culture-games",
+   "name": "Pop culture",
+   "count": 1,
+   "page_url": "https://dlecharts.com/games"
+  }
+ ],
+ "games": [
+  {
+   "slug": "stackdown",
+   "name": "Stackdown",
+   "maker": "Waffle Studio",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Find every five-letter word hidden in a stack of tiles until the stack is gone.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://puzzlist.com/stackdown",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 1,
+    "weeks_on_chart": 25,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "glyph",
+   "name": "Glyph",
+   "maker": "Stephen Cassilo",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Work out the hidden word from one symbol made by stacking its letters on top of each other.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://glyph.today/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 2,
+    "weeks_on_chart": 15,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "daily-tens",
+   "name": "Daily Tens",
+   "maker": "Daily Tens",
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Name the ten items on today's top-10 list for one category.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://dailytens.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 3,
+    "weeks_on_chart": 30,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "number-waffle",
+   "name": "Number Waffle",
+   "maker": "Waffle Studio",
+   "category": "math-games",
+   "category_name": "Math",
+   "summary": "Swap numbers around a waffle-shaped grid until each row and column holds 1 to 7.",
+   "play_time": "2-5 min",
+   "free": "free daily game, paid extras on the official site",
+   "account": "sign-in optional",
+   "official_url": "https://wafflegame.net/numberwaffle",
+   "page_url": "https://dlecharts.com/games/number-waffle",
+   "chart": {
+    "this_week_rank": 9,
+    "peak_rank": 1,
+    "weeks_on_chart": 33,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "stars",
+   "name": "Stars",
+   "maker": "Inkwell Games",
+   "category": "logic-games",
+   "category_name": "Logic",
+   "summary": "Put exactly two stars in every row, column and region.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://inkwellgames.com/games/stars",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 3,
+    "weeks_on_chart": 17,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "scrandle",
+   "name": "Scrandle 2",
+   "maker": "danbo",
+   "category": "food-games",
+   "category_name": "Food",
+   "summary": "Two dishes, one pick: choose the one that scored higher in social media polls.",
+   "play_time": null,
+   "free": "free daily game, paid extras on the official site",
+   "account": "sign-in optional",
+   "official_url": "https://scrandle.com/",
+   "page_url": "https://dlecharts.com/games/scrandle",
+   "chart": {
+    "this_week_rank": 34,
+    "peak_rank": 2,
+    "weeks_on_chart": 33,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "parseword",
+   "name": "Parseword",
+   "maker": "Gremco Industries",
+   "category": "cryptic-crosswords",
+   "category_name": "Crosswords",
+   "summary": "Josh Wardle's follow-up to Wordle: crack one cryptic crossword clue a day.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://www.parseword.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 7,
+    "weeks_on_chart": 21,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "map-tap",
+   "name": "MapTap",
+   "maker": "nibble.games",
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Tap a spinning 3D globe as close as you can to five named places.",
+   "play_time": "2-5 min",
+   "free": "free",
+   "account": null,
+   "official_url": "https://maptap.gg",
+   "page_url": "https://dlecharts.com/games/map-tap",
+   "chart": {
+    "this_week_rank": 36,
+    "peak_rank": 8,
+    "weeks_on_chart": 33,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "tiled-words",
+   "name": "Tiled Words",
+   "maker": "Blue Ox Family Games",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Slide and turn tiles until the crossword grid is whole again.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://tiledwords.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 9,
+    "weeks_on_chart": 17,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "curdle",
+   "name": "Curdle",
+   "maker": "Gumbo Systems",
+   "category": "weird-games",
+   "category_name": "Weird",
+   "summary": "Guess the mystery cheese in as few tries as you can.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://gumbo.systems/curdle/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 10,
+    "weeks_on_chart": 4,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "color-guesser",
+   "name": "Color Guesser",
+   "maker": "Kiru",
+   "category": "visual-games",
+   "category_name": "Visual",
+   "summary": "Read a color's name and pick its exact shade in a single try.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://colorguesser.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 6,
+    "weeks_on_chart": 12,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "mini-murdle",
+   "name": "Mini Murdle",
+   "maker": "G.T. Karber",
+   "category": "logic-games",
+   "category_name": "Logic",
+   "summary": "A pocket-sized murder mystery: match suspect, weapon and place from a few clues.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://murdle.com/?mode=tutorial",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 5,
+    "weeks_on_chart": 20,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "waffle",
+   "name": "Waffle",
+   "maker": "Waffle Studio",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Swap letters on a waffle-shaped grid until every word is correct.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://wafflegame.net/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 13,
+    "weeks_on_chart": 6,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "connections",
+   "name": "Connections",
+   "maker": "NYT Games",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Sort sixteen words into four groups that share a hidden link.",
+   "play_time": "2-5 min",
+   "free": "free daily game, paid extras on the official site",
+   "account": "sign-in optional",
+   "official_url": "https://www.nytimes.com/games/connections",
+   "page_url": "https://dlecharts.com/games/connections",
+   "chart": {
+    "this_week_rank": 38,
+    "peak_rank": 8,
+    "weeks_on_chart": 33,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "wridges",
+   "name": "Wridges",
+   "maker": "Washington Post",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Drag across the board to spell words, always starting from the bottom row.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.washingtonpost.com/games/wridges/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 13,
+    "weeks_on_chart": 11,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "betweenle",
+   "name": "Betweenle",
+   "maker": "Nebula Bytes",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Find the secret five-letter word by narrowing the gap between two words in the alphabet.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://betweenle.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 9,
+    "weeks_on_chart": 16,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "wordle",
+   "name": "Wordle",
+   "maker": "NYT Games",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Guess the five-letter word in six tries, with colored hints after each guess.",
+   "play_time": "2-5 min",
+   "free": "free daily game, paid extras on the official site",
+   "account": "sign-in optional",
+   "official_url": "https://www.nytimes.com/games/wordle/index.html",
+   "page_url": "https://dlecharts.com/games/wordle",
+   "chart": {
+    "this_week_rank": 29,
+    "peak_rank": 15,
+    "weeks_on_chart": 33,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "wrestle-play-grid",
+   "name": "WrestlePlay Grid",
+   "maker": "WrestlePlay",
+   "category": "sports-games",
+   "category_name": "Sports",
+   "summary": "Fill a 3×3 grid with wrestlers who match both the row and the column.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://wrestleplay.com/wrestling-grid",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 18,
+    "weeks_on_chart": 5,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "jigsaw-explorer",
+   "name": "Jigsaw Explorer",
+   "maker": "Carolina Road Media",
+   "category": "visual-games",
+   "category_name": "Visual",
+   "summary": "Put together a new jigsaw picture each day by dragging and turning pieces.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.jigsawexplorer.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 19,
+    "weeks_on_chart": 4,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "cinematrix",
+   "name": "Cinematrix",
+   "maker": "Vulture",
+   "category": "movies-and-tv-games",
+   "category_name": "Movies & TV",
+   "summary": "Fill nine squares with films that fit each row and column rule.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.vulture.com/article/daily-movie-grid-trivia-game-cinematrix.html",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 15,
+    "weeks_on_chart": 28,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "which-way",
+   "name": "WhichWay",
+   "maker": "Eyospace",
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Point an arrow from one country toward a target country and see how close you aim.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://whichway.is",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 21,
+    "weeks_on_chart": 3,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "chronoodle",
+   "name": "Chronoodle",
+   "maker": "Craig Dugas",
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Put seven events on one theme in order, oldest first.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://chronoodle.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 4,
+    "weeks_on_chart": 14,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "crossclimb",
+   "name": "Crossclimb",
+   "maker": "LinkedIn",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Answer clues to fill a word ladder where each rung changes one letter.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": null,
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 21,
+    "weeks_on_chart": 5,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "metazooa",
+   "name": "Metazooa",
+   "maker": "Trainwreck Labs",
+   "category": "animal-games",
+   "category_name": "Animals",
+   "summary": "Guess animals and use the tree of life to close in on today's hidden species.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://metazooa.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 24,
+    "weeks_on_chart": 3,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "raddle",
+   "name": "Raddle",
+   "maker": "The Mystery League",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Change one word into another, one clue-guided step at a time.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://raddle.quest/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 10,
+    "weeks_on_chart": 9,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "clues-by-sam",
+   "name": "Clues by Sam",
+   "maker": "Ad Artis Oy",
+   "category": "logic-games",
+   "category_name": "Logic",
+   "summary": "Use logic to sort a cast of people into criminals and innocents.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://cluesbysam.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 15,
+    "weeks_on_chart": 12,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "worldle",
+   "name": "Worldle",
+   "maker": "Teuteuf Games",
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Name the country from its outline, with distance and direction after each guess.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://worldle.teuteuf.fr/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 27,
+    "weeks_on_chart": 4,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "circuits",
+   "name": "Circuits",
+   "maker": "Puzzmo",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Put one word in each box so every arrow makes a real compound word.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.puzzmo.com/play/circuits",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 28,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "picsey",
+   "name": "Picsey",
+   "maker": null,
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Reveal tiles one at a time and name the hidden picture early.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://picsey.io",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 29,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "boston-globe-mini-crossword",
+   "name": "Boston Globe Mini Crossword",
+   "maker": "Boston Globe",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "A small 5×5 crossword from the Boston Globe, done in minutes.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://www.bostonglobe.com/games/mini-crossword/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 30,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "pivots",
+   "name": "Pivots",
+   "maker": "Puzzle Pass",
+   "category": "logic-games",
+   "category_name": "Logic",
+   "summary": "Rotate groups of tiles until every letter or number sits in the right place.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://playpivots.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 31,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "travle",
+   "name": "travle",
+   "maker": "Teuteuf Games",
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Get from one country to another by naming the countries along the shortest route.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://travle.earth",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 32,
+    "weeks_on_chart": 3,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "redactle",
+   "name": "Redactle",
+   "maker": null,
+   "category": "logic-games",
+   "category_name": "Logic",
+   "summary": "Uncover a hidden Wikipedia-style article by guessing the words that appear in it.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://redactle.net/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 33,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "chain-which",
+   "name": "ChainWhich",
+   "maker": null,
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Pick the words that link up into a chain of compound words and phrases.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://chainwhich.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 23,
+    "weeks_on_chart": 3,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "open-guessr",
+   "name": "OpenGuessr",
+   "maker": "PaulPlay",
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Drop into a random Street View spot and guess where in the world you are.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://openguessr.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 17,
+    "weeks_on_chart": 4,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "pixletters",
+   "name": "Pixletters",
+   "maker": "Nebula Bytes",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Guess a five-letter word in five tries, with hints shown as pixels.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://pixletters.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 7,
+    "weeks_on_chart": 13,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "food-guessr",
+   "name": "FoodGuessr",
+   "maker": null,
+   "category": "food-games",
+   "category_name": "Food",
+   "summary": "Look at a dish and guess which country or region it comes from.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.foodguessr.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 22,
+    "weeks_on_chart": 4,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "geodle",
+   "name": "Geodle",
+   "maker": "Muhashi",
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Find the hidden country using clues from six geography categories.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://geodle.me",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 38,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "squaredle",
+   "name": "Squaredle",
+   "maker": "Michael Giuffrida",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Swipe across a letter grid to find every word of four letters or more.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://squaredle.app/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 39,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "traversle",
+   "name": "Traversle",
+   "maker": "Nicholas Goguen-Compagnoni, Kenny Peng, Nikhil Garg, and Jon Kleinberg",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Hop through related words to reach the target in as few steps as you can.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://web.archive.org/web/*/https://traversle.io/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 40,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-05-11"
+   }
+  },
+  {
+   "slug": "venn-puzzle",
+   "name": "Venn Puzzle",
+   "maker": null,
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Drop each word into the right part of a Venn diagram.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.vennpuzzle.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 20,
+    "weeks_on_chart": 19,
+    "first_charted": "2026-05-18"
+   }
+  },
+  {
+   "slug": "zip",
+   "name": "Zip",
+   "maker": "LinkedIn",
+   "category": "visual-games",
+   "category_name": "Visual",
+   "summary": "Draw one continuous path that passes the numbers in order.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": null,
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 20,
+    "weeks_on_chart": 11,
+    "first_charted": "2026-05-18"
+   }
+  },
+  {
+   "slug": "sexaginta-quattuordle",
+   "name": "Sexaginta-quattuordle (64ordle)",
+   "maker": "Catherine Cowie",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Sixty-four Wordle boards at once, with seventy guesses to solve them all.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://64ordle.au/?mode=daily",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 29,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-05-18"
+   }
+  },
+  {
+   "slug": "wrodeo",
+   "name": "Wrodeo",
+   "maker": "Kelsey Rexroat and Dan",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Guess words to fill in a passage from a book, one word at a time.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://wrodeo.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 23,
+    "weeks_on_chart": 5,
+    "first_charted": "2026-05-18"
+   }
+  },
+  {
+   "slug": "colorfle",
+   "name": "Colorfle",
+   "maker": "Michael",
+   "category": "visual-games",
+   "category_name": "Visual",
+   "summary": "Mix three colors to match today's target shade.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://colorfle.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 31,
+    "weeks_on_chart": 5,
+    "first_charted": "2026-05-18"
+   }
+  },
+  {
+   "slug": "minute-cryptic",
+   "name": "Minute Cryptic",
+   "maker": "Minute Cryptic",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "One short cryptic clue a day, with hints that teach you how cryptics work.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.minutecryptic.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 23,
+    "weeks_on_chart": 4,
+    "first_charted": "2026-05-18"
+   }
+  },
+  {
+   "slug": "murdle",
+   "name": "Murdle",
+   "maker": "G.T. Karber",
+   "category": "logic-games",
+   "category_name": "Logic",
+   "summary": "Solve a daily murder mystery with logic grids and clues.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://murdle.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 12,
+    "weeks_on_chart": 27,
+    "first_charted": "2026-05-18"
+   }
+  },
+  {
+   "slug": "eightile",
+   "name": "Eightile",
+   "maker": "Alex Morgan",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Unscramble a set of letters into one word that uses all of them.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://eightile.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 34,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-05-18"
+   }
+  },
+  {
+   "slug": "how-many",
+   "name": "HowMany",
+   "maker": "Nick Nicholaou",
+   "category": "estimation",
+   "category_name": "Estimation",
+   "summary": "Guess a real-world number and use higher or lower hints to get closer.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://howmany.at/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 35,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-05-18"
+   }
+  },
+  {
+   "slug": "word-weld",
+   "name": "Word Weld",
+   "maker": "Redividers",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Put the loose words in the right order between the fixed ones.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://wordweld.redividers.app/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 40,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-05-18"
+   }
+  },
+  {
+   "slug": "magnitudle",
+   "name": "Magnitudle",
+   "maker": "GriddleLink Games",
+   "category": "estimation",
+   "category_name": "Estimation",
+   "summary": "Estimate a real-world number and see how your guess compares with other players.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://magnitudle.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 7,
+    "weeks_on_chart": 13,
+    "first_charted": "2026-05-25"
+   }
+  },
+  {
+   "slug": "celtix",
+   "name": "Celtix",
+   "maker": "Andrew Taylor",
+   "category": "logic-games",
+   "category_name": "Logic",
+   "summary": "Add walls to a grid so the paths flow into a Celtic knot, using as few walls as you can.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.andrewt.net/puzzles/celtix/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 26,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-05-25"
+   }
+  },
+  {
+   "slug": "globe-hoppr",
+   "name": "GlobeHoppr",
+   "maker": "GriddleLink Games",
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Pick stopover cities to build the shortest route to the destination.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://globehoppr.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 28,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-05-25"
+   }
+  },
+  {
+   "slug": "shuntle",
+   "name": "Shuntle",
+   "maker": "Kelly Dornhaus and LSK",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "A Wordle twist where the answer can be four to seven letters long.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://shuntle.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 35,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-05-25"
+   }
+  },
+  {
+   "slug": "bracket-city",
+   "name": "Bracket City",
+   "maker": "The Atlantic",
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Solve nested clues in brackets to finish a short passage, from The Atlantic.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.theatlantic.com/games/bracket-city/",
+   "page_url": "https://dlecharts.com/games/bracket-city",
+   "chart": {
+    "this_week_rank": 40,
+    "peak_rank": 33,
+    "weeks_on_chart": 10,
+    "first_charted": "2026-05-25"
+   }
+  },
+  {
+   "slug": "poople",
+   "name": "Poople",
+   "maker": "Elias Furst",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Turn today's word into POOP by changing one letter at a time.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://poople.io/",
+   "page_url": "https://dlecharts.com/games/poople",
+   "chart": {
+    "this_week_rank": 12,
+    "peak_rank": 1,
+    "weeks_on_chart": 29,
+    "first_charted": "2026-05-25"
+   }
+  },
+  {
+   "slug": "cascadle",
+   "name": "Cascadle",
+   "maker": "Reason Factory",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Guess five words in a row, growing from three letters up to seven.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://cascadle.xyz/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 31,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-05-25"
+   }
+  },
+  {
+   "slug": "hexes",
+   "name": "Hexes",
+   "maker": "Three Emojis Studios",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Make words from seven letters, always using the one in the middle.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://threeemojis.com/en-US/play/hexes",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 15,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-06-01"
+   }
+  },
+  {
+   "slug": "blinkle",
+   "name": "Blinkle",
+   "maker": "Ruben Perez",
+   "category": "visual-games",
+   "category_name": "Visual",
+   "summary": "See a picture for five seconds, then answer a quick question about it.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://blinklegame.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 23,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-06-01"
+   }
+  },
+  {
+   "slug": "crosstune",
+   "name": "Crosstune",
+   "maker": "Flatwhite Studios",
+   "category": "music-games",
+   "category_name": "Music",
+   "summary": "Play short music clips and fill a crossword with the songs and artists.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://crosstune.io",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 13,
+    "weeks_on_chart": 16,
+    "first_charted": "2026-06-01"
+   }
+  },
+  {
+   "slug": "tradle",
+   "name": "Tradle",
+   "maker": "OEC Games",
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Name the country from a chart of what it sells abroad, in six guesses.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://oec.world/en/games/tradle",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 29,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-06-01"
+   }
+  },
+  {
+   "slug": "geo-connections",
+   "name": "GeoConnections",
+   "maker": "Teuteuf Games",
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Spot the geography theme that ties today's clues together.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://geoconnections.net",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 32,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-06-01"
+   }
+  },
+  {
+   "slug": "factle",
+   "name": "Factle",
+   "maker": "Front Office Sports",
+   "category": "sports-games",
+   "category_name": "Sports",
+   "summary": "Rank the top five answers to a daily sports trivia question.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://frontofficesports.com/trivia/factle/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 21,
+    "weeks_on_chart": 3,
+    "first_charted": "2026-06-01"
+   }
+  },
+  {
+   "slug": "clue-day",
+   "name": "ClueDay",
+   "maker": "Tanya Gupta",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Guess the mystery word from a clue that gets easier after each miss.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://clueday.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 35,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-06-01"
+   }
+  },
+  {
+   "slug": "references",
+   "name": "References",
+   "maker": "@referencesgame",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Guess a word from up to four reference clues.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://referencesgame.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 12,
+    "weeks_on_chart": 3,
+    "first_charted": "2026-06-08"
+   }
+  },
+  {
+   "slug": "lettergrams",
+   "name": "Lettergrams",
+   "maker": "Waffle Studio",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Play all your letter tiles onto the board in linked words for the best score.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://puzzlist.com/lettergrams/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 17,
+    "weeks_on_chart": 12,
+    "first_charted": "2026-06-08"
+   }
+  },
+  {
+   "slug": "la-times-mini-crossword",
+   "name": "L.A. Times Mini Crossword",
+   "maker": "L.A. Times",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "A small 5×5 crossword from the LA Times, done in minutes.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://www.latimes.com/games/mini-crossword",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 23,
+    "weeks_on_chart": 6,
+    "first_charted": "2026-06-08"
+   }
+  },
+  {
+   "slug": "aita-guesser",
+   "name": "AITA Guesser",
+   "maker": "Muhashi",
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Read a real Reddit story and guess how the community judged it.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://muhashi.com/aita-guesser/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 28,
+    "weeks_on_chart": 7,
+    "first_charted": "2026-06-08"
+   }
+  },
+  {
+   "slug": "jeffgoldblumle",
+   "name": "Jeffgoldblumle",
+   "maker": "Brian Glass",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Guess a twelve-letter word in three tries, with Wordle-style colors.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://jeffgoldblumle.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 2,
+    "weeks_on_chart": 14,
+    "first_charted": "2026-06-15"
+   }
+  },
+  {
+   "slug": "thruline",
+   "name": "Thruline",
+   "maker": "cyllibi",
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Find the one word that links four pictures, shown one by one.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://cyllibi.com/thruline/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 7,
+    "weeks_on_chart": 4,
+    "first_charted": "2026-06-15"
+   }
+  },
+  {
+   "slug": "0h-n0",
+   "name": "0h n0",
+   "maker": "Q42",
+   "category": "logic-games",
+   "category_name": "Logic",
+   "summary": "Place red dots so each blue number sees exactly that many dots.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://0hn0.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 15,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-06-15"
+   }
+  },
+  {
+   "slug": "yearbook",
+   "name": "Yearbook",
+   "maker": "Hindsight Games",
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Guess the year, from 1950 to 2025, with four clues that get more exact.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://yearbook.hindsightgames.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 20,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-06-15"
+   }
+  },
+  {
+   "slug": "bookidle",
+   "name": "Bookidle",
+   "maker": null,
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Name the book as its cover is slowly revealed.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://bookidle.com/daily-cover/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 22,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-06-15"
+   }
+  },
+  {
+   "slug": "mathdle",
+   "name": "Mathdle",
+   "maker": "Burrotech",
+   "category": "math-games",
+   "category_name": "Math",
+   "summary": "Combine the numbers with + − × ÷ to hit the target.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://mathdle.app",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 24,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-06-15"
+   }
+  },
+  {
+   "slug": "dont-wordle",
+   "name": "Don't Wordle",
+   "maker": null,
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Make six guesses that follow all the clues without hitting the answer.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://dontwordle.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 20,
+    "weeks_on_chart": 3,
+    "first_charted": "2026-06-15"
+   }
+  },
+  {
+   "slug": "dordle",
+   "name": "Dordle",
+   "maker": "Zaratustra Productions",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Solve two Wordles at once in seven guesses.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://zaratustra.itch.io/dordle",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 32,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-06-15"
+   }
+  },
+  {
+   "slug": "cartology",
+   "name": "Cartology",
+   "maker": "Neal",
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Pick the compass direction from where you are to the city on the map.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://cartologygame.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 33,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-06-15"
+   }
+  },
+  {
+   "slug": "wordhuntle",
+   "name": "Wordhuntle",
+   "maker": "mtomko87",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Link neighboring tiles to find every word on the board.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.wordhuntle.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 36,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-06-15"
+   }
+  },
+  {
+   "slug": "horsle",
+   "name": "Horsle",
+   "maker": "mikeo",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Wordle where the answer is always HORSE. The fun is in how you get there.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://cabletwo.net/horsle/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 18,
+    "weeks_on_chart": 12,
+    "first_charted": "2026-06-15"
+   }
+  },
+  {
+   "slug": "globle",
+   "name": "Globle",
+   "maker": "Trainwreck Labs",
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Find the hidden country on a globe that glows warmer as you get closer.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://globle-game.com/",
+   "page_url": "https://dlecharts.com/games/globle",
+   "chart": {
+    "this_week_rank": 25,
+    "peak_rank": 4,
+    "weeks_on_chart": 28,
+    "first_charted": "2026-06-15"
+   }
+  },
+  {
+   "slug": "word-bridge",
+   "name": "WordBridge",
+   "maker": "Daniel Elgallab",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Link a start word to a target word through as few related words as you can.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://wordbridge.danielgallab.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 21,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-06-22"
+   }
+  },
+  {
+   "slug": "chrono",
+   "name": "Chrono",
+   "maker": null,
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Drag events onto a timeline in the right order.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://chrono.quest",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 24,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-06-22"
+   }
+  },
+  {
+   "slug": "enclose-horse",
+   "name": "enclose.horse",
+   "maker": null,
+   "category": "visual-games",
+   "category_name": "Visual",
+   "summary": "Place walls to fence in the horse with as much grass as you can.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://enclose.horse/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 8,
+    "weeks_on_chart": 19,
+    "first_charted": "2026-06-22"
+   }
+  },
+  {
+   "slug": "homicidle",
+   "name": "Homicidle",
+   "maker": "Krimm240",
+   "category": "board-and-card-games",
+   "category_name": "Board & cards",
+   "summary": "Find the right character, weapon and place in six tries.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://bluequillstudios.com/homicidle/homicidle",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 37,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-06-22"
+   }
+  },
+  {
+   "slug": "hank-green-4x3",
+   "name": "4 × 3",
+   "maker": "Hank Green",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Hank Green's word game: make four groups of three, where one word fits every group.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://www.hankgreen.com/fourbythree",
+   "page_url": "https://dlecharts.com/games/hank-green-4x3",
+   "chart": {
+    "this_week_rank": 27,
+    "peak_rank": 3,
+    "weeks_on_chart": 26,
+    "first_charted": "2026-06-29"
+   }
+  },
+  {
+   "slug": "loopy-river",
+   "name": "Loopy River",
+   "maker": "Inkwell Games",
+   "category": "visual-games",
+   "category_name": "Visual",
+   "summary": "Draw one path that visits every tile once without crossing itself.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://inkwellgames.com/games/loopy-river",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 6,
+    "weeks_on_chart": 23,
+    "first_charted": "2026-06-29"
+   }
+  },
+  {
+   "slug": "nodes",
+   "name": "Nodes",
+   "maker": "N'Art Apps",
+   "category": "visual-games",
+   "category_name": "Visual",
+   "summary": "Connect numbered points in order to reveal a geometric picture.",
+   "play_time": "15+ min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.nodes-game.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 23,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-06-29"
+   }
+  },
+  {
+   "slug": "pile-up-poker",
+   "name": "Pile-Up Poker",
+   "maker": "Puzzmo",
+   "category": "board-and-card-games",
+   "category_name": "Board & cards",
+   "summary": "Place cards in a grid to make poker hands across rows, columns and corners.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.puzzmo.com/play/pile-up-poker",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 29,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-06-29"
+   }
+  },
+  {
+   "slug": "wrd-link",
+   "name": "WRD LINK",
+   "maker": "DINONUGGIE",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Turn the start word into the target word through real words in between.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.wrdlink.io/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 30,
+    "weeks_on_chart": 5,
+    "first_charted": "2026-06-29"
+   }
+  },
+  {
+   "slug": "time-line",
+   "name": "TimeLine",
+   "maker": "Kenan Sakarcan",
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Put moments from history in the right order on a timeline.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://www.playtimelines.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 38,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-06-29"
+   }
+  },
+  {
+   "slug": "pun-fiction-box-office-blunders",
+   "name": "PunFiction: Box Office Blunders",
+   "maker": "Golden Pineapple Games",
+   "category": "movies-and-tv-games",
+   "category_name": "Movies & TV",
+   "summary": "Name today's parody film title from punny plot and quote clues.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://web.archive.org/web/*/https://iwandres.github.io/PunFiction/boxofficeblunders/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 32,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-07-06"
+   }
+  },
+  {
+   "slug": "nearly-nothing",
+   "name": "Nearly Nothing",
+   "maker": "MemeWorks",
+   "category": "arcade-games",
+   "category_name": "Arcade",
+   "summary": "Start as a dust mite and eat bigger creatures until you rule the meadow.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://web.archive.org/web/*/https://nearlynothing.io",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 35,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-07-06"
+   }
+  },
+  {
+   "slug": "wend",
+   "name": "Wend",
+   "maker": "LinkedIn",
+   "category": "word-search",
+   "category_name": "Word search",
+   "summary": "Find hidden words in paths that can bend in any direction.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": null,
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 27,
+    "weeks_on_chart": 6,
+    "first_charted": "2026-07-06"
+   }
+  },
+  {
+   "slug": "mystery-o-matic",
+   "name": "mystery-o-matic",
+   "maker": "Gabbo Industries",
+   "category": "logic-games",
+   "category_name": "Logic",
+   "summary": "Work out who did it, with what, and when.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://mystery-o-matic.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 17,
+    "weeks_on_chart": 6,
+    "first_charted": "2026-07-06"
+   }
+  },
+  {
+   "slug": "18-words",
+   "name": "18 Words",
+   "maker": "PZL Games",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Unscramble eighteen words, each against its own timer.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://18words.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 6,
+    "weeks_on_chart": 15,
+    "first_charted": "2026-07-13"
+   }
+  },
+  {
+   "slug": "broken-words",
+   "name": "Broken Words",
+   "maker": null,
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Tap word pieces in the right order to rebuild the answer to each clue.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.brokenwords.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 25,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-07-13"
+   }
+  },
+  {
+   "slug": "outlier",
+   "name": "Outlier",
+   "maker": "Outlier Games",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Pull ten words from a letter grid; rare words score far more.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://playoutlier.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 25,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-07-13"
+   }
+  },
+  {
+   "slug": "songless",
+   "name": "Songless",
+   "maker": "Lessgames",
+   "category": "music-games",
+   "category_name": "Music",
+   "summary": "Name the song from clips that start at a tenth of a second and get longer.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://lessgames.com/songless",
+   "page_url": "https://dlecharts.com/games/songless",
+   "chart": {
+    "this_week_rank": 39,
+    "peak_rank": 1,
+    "weeks_on_chart": 23,
+    "first_charted": "2026-07-20"
+   }
+  },
+  {
+   "slug": "vexle",
+   "name": "Vexle",
+   "maker": "VEXLE",
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Draw a country's flag from memory, then rebuild another one with color hints.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://vexle.org",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 2,
+    "weeks_on_chart": 14,
+    "first_charted": "2026-07-20"
+   }
+  },
+  {
+   "slug": "one-word-search",
+   "name": "One Word Search",
+   "maker": "Waffle Studio",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Find one hidden word in the grid, ten times over.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://puzzlist.com/onewordsearch",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 8,
+    "weeks_on_chart": 12,
+    "first_charted": "2026-07-20"
+   }
+  },
+  {
+   "slug": "cadgy",
+   "name": "Cadgy",
+   "maker": "OneLook",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Pick one letter from each column to spell five-letter words, aiming for 200 points.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.onelook.com/cadgy/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 28,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-07-27"
+   }
+  },
+  {
+   "slug": "poke-cryptic",
+   "name": "PokeCryptic",
+   "maker": null,
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "One cryptic clue a day where every answer is from the Pokémon world.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://pokecryptic.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 32,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-07-27"
+   }
+  },
+  {
+   "slug": "fishdle",
+   "name": "Fishdle",
+   "maker": "Tackle Village",
+   "category": "animal-games",
+   "category_name": "Animals",
+   "summary": "Guess the fish species using family and distance hints.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://tacklevillage.com/fishdle-game/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 29,
+    "weeks_on_chart": 7,
+    "first_charted": "2026-08-03"
+   }
+  },
+  {
+   "slug": "sporcle-acrostic",
+   "name": "Sporcle Acrostic",
+   "maker": "Sporcle",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Answer trivia clues and use their letters to reveal a hidden quote.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.sporcle.com/acrostic/play",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 31,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-08-03"
+   }
+  },
+  {
+   "slug": "extreme-quordle",
+   "name": "Extreme Quordle",
+   "maker": "Merriam-Webster",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Solve four Wordles at once with only eight guesses.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.merriam-webster.com/games/quordle/#/extreme?overlay=extreme-modal-welcome",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 34,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-08-03"
+   }
+  },
+  {
+   "slug": "scooch",
+   "name": "Scooch",
+   "maker": "Richard Cooper",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Slide jumbled letter tiles into place to reveal a word or phrase.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://playscooch.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 37,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-08-03"
+   }
+  },
+  {
+   "slug": "reunion",
+   "name": "Reunion",
+   "maker": "Merriam-Webster",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Move letters until every row and column spells a word and the two animals meet.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.merriam-webster.com/games/reunion",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 34,
+    "weeks_on_chart": 4,
+    "first_charted": "2026-08-03"
+   }
+  },
+  {
+   "slug": "krillion",
+   "name": "Krillion",
+   "maker": "krillion.io",
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Answer seven 'name a…' prompts in 25 seconds each. The rarer your right answer, the more it scores.",
+   "play_time": "~3 min",
+   "free": "free daily game, paid extras on the official site",
+   "account": null,
+   "official_url": "https://krillion.io",
+   "page_url": "https://dlecharts.com/games/krillion",
+   "chart": {
+    "this_week_rank": 1,
+    "peak_rank": 1,
+    "weeks_on_chart": 20,
+    "first_charted": "2026-08-10"
+   }
+  },
+  {
+   "slug": "pokennection",
+   "name": "Pokennection",
+   "maker": "Jhonathan Barreiro",
+   "category": "fandom-games",
+   "category_name": "Fandom",
+   "summary": "Find four groups of four Pokémon that share a link.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.pokennection.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 9,
+    "weeks_on_chart": 15,
+    "first_charted": "2026-08-10"
+   }
+  },
+  {
+   "slug": "puzzleship-bloxist",
+   "name": "Puzzleship Bloxist",
+   "maker": "Puzzleship",
+   "category": "logic-games",
+   "category_name": "Logic",
+   "summary": "Roll a block across the board and drop it upright into the hole.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://www.puzzleship.com/logic/bloxist",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 38,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-08-10"
+   }
+  },
+  {
+   "slug": "rabbit-hole",
+   "name": "Rabbit Hole",
+   "maker": "Zureus Ltd",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Get from one word to another through rhymes, synonyms and opposites.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://rabbit-hole-game.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 23,
+    "weeks_on_chart": 3,
+    "first_charted": "2026-08-17"
+   }
+  },
+  {
+   "slug": "estimatle",
+   "name": "Estimatle",
+   "maker": "Emplexity",
+   "category": "estimation",
+   "category_name": "Estimation",
+   "summary": "Slide to your best guess on five trivia numbers and score by how close you get.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://estimatle.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 24,
+    "weeks_on_chart": 8,
+    "first_charted": "2026-08-17"
+   }
+  },
+  {
+   "slug": "impress",
+   "name": "Impress",
+   "maker": "Derek Peterson",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Spell words with limited ink to build a bonus, then find the hidden word.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://impress.ink",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 29,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-08-17"
+   }
+  },
+  {
+   "slug": "tilly-flip",
+   "name": "TillyFlip",
+   "maker": "Simon Newman",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Flip tiles to reveal letters and guess five words before your fifteen lives run out.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.tillyflip.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 37,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-08-17"
+   }
+  },
+  {
+   "slug": "ribbit",
+   "name": "Ribbit",
+   "maker": "Puzzmo",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Find words of four letters or more as the board shrinks and frogs appear.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.puzzmo.com/play/ribbit",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 17,
+    "weeks_on_chart": 10,
+    "first_charted": "2026-08-17"
+   }
+  },
+  {
+   "slug": "yesternerd",
+   "name": "Yesternerd",
+   "maker": "Daniel Illes",
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Four small history games a day about people, dates, objects and themes.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://yesternerd.app/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 26,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-08-24"
+   }
+  },
+  {
+   "slug": "swervle",
+   "name": "Swervle",
+   "maker": null,
+   "category": "arcade-games",
+   "category_name": "Arcade",
+   "summary": "Drive through every checkpoint for your best time.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://swervle.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 27,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-08-24"
+   }
+  },
+  {
+   "slug": "collide",
+   "name": "COLLIDE",
+   "maker": "Paul Khosla",
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Find every country, airport, element and more that shares one short code.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://playcollide.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 30,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-08-24"
+   }
+  },
+  {
+   "slug": "travel-guessr",
+   "name": "TravelGuessr",
+   "maker": "Avionista",
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Look at four travel photos and pin each place on a world map.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://travelguessr.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 32,
+    "weeks_on_chart": 5,
+    "first_charted": "2026-08-24"
+   }
+  },
+  {
+   "slug": "tungle",
+   "name": "Tungle",
+   "maker": "Andreassen Technologies",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Drag through neighboring letters to find every hidden word.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.tungle.app/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 26,
+    "weeks_on_chart": 3,
+    "first_charted": "2026-08-24"
+   }
+  },
+  {
+   "slug": "chessle",
+   "name": "Chessle",
+   "maker": "Jack Li",
+   "category": "board-and-card-games",
+   "category_name": "Board & cards",
+   "summary": "Guess the chess opening, move by move, for both sides.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://jackli.gg/chessle",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 16,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-08-31"
+   }
+  },
+  {
+   "slug": "clueless",
+   "name": "Clueless",
+   "maker": "Lessgames",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Guess the hidden word using a closeness score after each try.",
+   "play_time": "5-15 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://lessgames.com/clueless",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 18,
+    "weeks_on_chart": 11,
+    "first_charted": "2026-08-31"
+   }
+  },
+  {
+   "slug": "wirespan",
+   "name": "Wirespan",
+   "maker": "Derek Peterson",
+   "category": "logic-games",
+   "category_name": "Logic",
+   "summary": "Place towers so power reaches every house with the least wire.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://wirespan.app",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 21,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-08-31"
+   }
+  },
+  {
+   "slug": "top-answer-club",
+   "name": "Top Answer Club",
+   "maker": "Vince Murray",
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Type the six most popular survey answers before you lose three lives.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://www.topanswerclub.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 23,
+    "weeks_on_chart": 12,
+    "first_charted": "2026-08-31"
+   }
+  },
+  {
+   "slug": "film-link",
+   "name": "FilmLink",
+   "maker": "FilmLink",
+   "category": "movies-and-tv-games",
+   "category_name": "Movies & TV",
+   "summary": "Jump from film to film through cast and crew to reach the target film.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://filmlink.io",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 30,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-08-31"
+   }
+  },
+  {
+   "slug": "dartwords",
+   "name": "Dartwords",
+   "maker": "The Game Band",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Guess any word and read Darty's hints to find the secret one.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://www.dartwords.com/",
+   "page_url": "https://dlecharts.com/games/dartwords",
+   "chart": {
+    "this_week_rank": 20,
+    "peak_rank": 4,
+    "weeks_on_chart": 16,
+    "first_charted": "2026-09-07"
+   }
+  },
+  {
+   "slug": "wordspine",
+   "name": "Wordspine",
+   "maker": "Ben Yoskovitz",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Find a word that starts and ends with the given letters and keeps the middle ones in order.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://wordspine.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 36,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-09-07"
+   }
+  },
+  {
+   "slug": "seldom",
+   "name": "Seldom",
+   "maker": null,
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Give five answers to one question, each as rare as you can.",
+   "play_time": "2-5 min",
+   "free": "free",
+   "account": null,
+   "official_url": "https://www.playseldom.com",
+   "page_url": "https://dlecharts.com/games/seldom",
+   "chart": {
+    "this_week_rank": 24,
+    "peak_rank": 20,
+    "weeks_on_chart": 15,
+    "first_charted": "2026-09-07"
+   }
+  },
+  {
+   "slug": "size-it-up",
+   "name": "Size It Up",
+   "maker": "GriddleLink Games",
+   "category": "estimation",
+   "category_name": "Estimation",
+   "summary": "Resize each shape until it matches its real size next to the reference object.",
+   "play_time": null,
+   "free": "free",
+   "account": null,
+   "official_url": "https://magnitudle.com/size-it-up",
+   "page_url": "https://dlecharts.com/games/size-it-up",
+   "chart": {
+    "this_week_rank": 6,
+    "peak_rank": 1,
+    "weeks_on_chart": 15,
+    "first_charted": "2026-09-14"
+   }
+  },
+  {
+   "slug": "pyralinks",
+   "name": "Pyralinks",
+   "maker": "TMBoyz LLC",
+   "category": "logic-games",
+   "category_name": "Logic",
+   "summary": "Arrange items in a pyramid so each one links to the two below it.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.pyralinks.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 9,
+    "weeks_on_chart": 13,
+    "first_charted": "2026-09-14"
+   }
+  },
+  {
+   "slug": "beeswax",
+   "name": "Beeswax",
+   "maker": "Andrew Kong",
+   "category": "other",
+   "category_name": "Other",
+   "summary": "Hear five words read aloud, each harder than the last, and spell them. One wrong letter ends your day.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": null,
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 25,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-09-14"
+   }
+  },
+  {
+   "slug": "the-loop",
+   "name": "The Loop",
+   "maker": "Britannica",
+   "category": "logic-games",
+   "category_name": "Logic",
+   "summary": "Arrange pictures in a circle so each pair next to each other connects.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.britannica.com/games/loop",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 26,
+    "weeks_on_chart": 13,
+    "first_charted": "2026-09-14"
+   }
+  },
+  {
+   "slug": "fact-map",
+   "name": "FactMap",
+   "maker": "Tucana Digital",
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Read five facts and pin where each one happened, for up to 1,000 points each.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://www.factmap.world/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 18,
+    "weeks_on_chart": 11,
+    "first_charted": "2026-09-21"
+   }
+  },
+  {
+   "slug": "geo-slice",
+   "name": "GeoSlice",
+   "maker": "GeoTom",
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Draw one line that splits a map into two halves with equal population.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://geoslice.net/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 21,
+    "weeks_on_chart": 6,
+    "first_charted": "2026-09-21"
+   }
+  },
+  {
+   "slug": "gnarly-q",
+   "name": "GnarlyQ",
+   "maker": "Morgantown Media",
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Tap the five right answers in a category and decide when to stop before a wrong pick.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://gnarlyq.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 22,
+    "weeks_on_chart": 12,
+    "first_charted": "2026-09-21"
+   }
+  },
+  {
+   "slug": "around-here-somewhere",
+   "name": "Around Here Somewhere",
+   "maker": null,
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Search Street View to find one hidden object somewhere on Earth.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://aroundheresomewhere.co/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 36,
+    "weeks_on_chart": 3,
+    "first_charted": "2026-09-21"
+   }
+  },
+  {
+   "slug": "namesake",
+   "name": "Namesake",
+   "maker": "Brent Peterson, Margot Newton, and Jessica Peterson",
+   "category": "pop-culture-games",
+   "category_name": "Pop culture",
+   "summary": "Pair twelve last names into six pairs who share a first name.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://www.namesakegame.com/",
+   "page_url": "https://dlecharts.com/games/namesake",
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 24,
+    "weeks_on_chart": 12,
+    "first_charted": "2026-09-28"
+   }
+  },
+  {
+   "slug": "majority",
+   "name": "Majority",
+   "maker": "Eliass ElAlaoui",
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Answer five prompts the way you think most players will.",
+   "play_time": null,
+   "free": "free",
+   "account": null,
+   "official_url": "https://www.majoritygame.com/",
+   "page_url": "https://dlecharts.com/games/majority",
+   "chart": {
+    "this_week_rank": 33,
+    "peak_rank": 10,
+    "weeks_on_chart": 13,
+    "first_charted": "2026-09-28"
+   }
+  },
+  {
+   "slug": "layers",
+   "name": "Layers",
+   "maker": "Hidden Layer Labs",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Beat four mini games to reveal sixteen words, then sort them into four groups.",
+   "play_time": "2-5 min",
+   "free": "free",
+   "account": null,
+   "official_url": "https://www.hiddenlayerlabs.com/play/",
+   "page_url": "https://dlecharts.com/games/layers",
+   "chart": {
+    "this_week_rank": 10,
+    "peak_rank": 3,
+    "weeks_on_chart": 12,
+    "first_charted": "2026-10-05"
+   }
+  },
+  {
+   "slug": "draw-the-border",
+   "name": "Draw the Border",
+   "maker": "Zimo",
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Draw a country's outline on a blank map and get scored for accuracy.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://drawtheborder.com",
+   "page_url": "https://dlecharts.com/games/draw-the-border",
+   "chart": {
+    "this_week_rank": 30,
+    "peak_rank": 6,
+    "weeks_on_chart": 11,
+    "first_charted": "2026-10-12"
+   }
+  },
+  {
+   "slug": "crowdle",
+   "name": "Crowdle",
+   "maker": "PZL Games",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Guess the crowd's top four answers to one prompt, in ranked order.",
+   "play_time": "2-5 min",
+   "free": "free",
+   "account": "no account needed",
+   "official_url": "https://pzlgames.com/games/crowdle/",
+   "page_url": "https://dlecharts.com/games/crowdle",
+   "chart": {
+    "this_week_rank": 4,
+    "peak_rank": 3,
+    "weeks_on_chart": 11,
+    "first_charted": "2026-10-12"
+   }
+  },
+  {
+   "slug": "chainle",
+   "name": "Chainle",
+   "maker": null,
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Find one word that links two or three clues, scored by how close it is in meaning.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://chainle.io/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 32,
+    "weeks_on_chart": 7,
+    "first_charted": "2026-10-12"
+   }
+  },
+  {
+   "slug": "fermi",
+   "name": "Fermi",
+   "maker": "Flatwhite Studios",
+   "category": "estimation",
+   "category_name": "Estimation",
+   "summary": "Make three estimates and score by how many times off you are.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://fermi.gg/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 32,
+    "weeks_on_chart": 6,
+    "first_charted": "2026-10-12"
+   }
+  },
+  {
+   "slug": "originle",
+   "name": "Originle",
+   "maker": null,
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Use up to eight clues about a real person's life to guess their home country.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://originle.io/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 4,
+    "weeks_on_chart": 4,
+    "first_charted": "2026-10-19"
+   }
+  },
+  {
+   "slug": "feetle",
+   "name": "Feetle",
+   "maker": "feetle.fun",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Turn today's word into FEET, changing one letter per step.",
+   "play_time": null,
+   "free": "free",
+   "account": null,
+   "official_url": "https://feetle.fun/",
+   "page_url": "https://dlecharts.com/games/feetle",
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 2,
+    "weeks_on_chart": 8,
+    "first_charted": "2026-10-26"
+   }
+  },
+  {
+   "slug": "range-squeeze",
+   "name": "Range Squeeze",
+   "maker": "Kefi Games",
+   "category": "estimation",
+   "category_name": "Estimation",
+   "summary": "Set a low and a high number that catch the answer, as tight as you dare.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://rangesqueeze.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 10,
+    "weeks_on_chart": 4,
+    "first_charted": "2026-10-26"
+   }
+  },
+  {
+   "slug": "moonshot",
+   "name": "Moonshot",
+   "maker": "Moonshot Games",
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Two category rounds, then a ladder where you aim for exact rarity levels.",
+   "play_time": "2-5 min",
+   "free": "free",
+   "account": null,
+   "official_url": "https://moonshotdailygame.com/",
+   "page_url": "https://dlecharts.com/games/moonshot",
+   "chart": {
+    "this_week_rank": 16,
+    "peak_rank": 9,
+    "weeks_on_chart": 9,
+    "first_charted": "2026-10-26"
+   }
+  },
+  {
+   "slug": "hundo",
+   "name": "Hundo",
+   "maker": "Kasper",
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Answer five questions with a number from 0 to 100. A perfect guess scores zero.",
+   "play_time": null,
+   "free": "free",
+   "account": "no account needed",
+   "official_url": "https://hundo.today/",
+   "page_url": "https://dlecharts.com/games/hundo",
+   "chart": {
+    "this_week_rank": 28,
+    "peak_rank": 13,
+    "weeks_on_chart": 9,
+    "first_charted": "2026-10-26"
+   }
+  },
+  {
+   "slug": "perceptle",
+   "name": "Perceptle",
+   "maker": null,
+   "category": "visual-games",
+   "category_name": "Visual",
+   "summary": "Five short tests a day, each on a different kind of visual judgment, with one combined score.",
+   "play_time": "~2 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://perceptle.com/",
+   "page_url": "https://dlecharts.com/games/perceptle",
+   "chart": {
+    "this_week_rank": 3,
+    "peak_rank": 2,
+    "weeks_on_chart": 8,
+    "first_charted": "2026-11-02"
+   }
+  },
+  {
+   "slug": "costcodle",
+   "name": "Costcodle",
+   "maker": "Kerm",
+   "category": "estimation",
+   "category_name": "Estimation",
+   "summary": "Guess the price of a Costco item in six tries.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://costcodle.com",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 25,
+    "weeks_on_chart": 5,
+    "first_charted": "2026-11-02"
+   }
+  },
+  {
+   "slug": "farflung",
+   "name": "Farflung",
+   "maker": null,
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Name countries that fit each prompt. Rarer right answers travel farther.",
+   "play_time": "2-5 min",
+   "free": "free",
+   "account": "sign-in optional",
+   "official_url": "https://farflung.game/",
+   "page_url": "https://dlecharts.com/games/farflung",
+   "chart": {
+    "this_week_rank": 13,
+    "peak_rank": 8,
+    "weeks_on_chart": 8,
+    "first_charted": "2026-11-02"
+   }
+  },
+  {
+   "slug": "extraplot",
+   "name": "Extraplot",
+   "maker": "GuessDash",
+   "category": "estimation",
+   "category_name": "Estimation",
+   "summary": "Draw the missing part of a real chart and score by how close your line is.",
+   "play_time": null,
+   "free": "free",
+   "account": null,
+   "official_url": "https://guessdash.com/extraplot",
+   "page_url": "https://dlecharts.com/games/extraplot",
+   "chart": {
+    "this_week_rank": 8,
+    "peak_rank": 2,
+    "weeks_on_chart": 6,
+    "first_charted": "2026-11-16"
+   }
+  },
+  {
+   "slug": "wonderhop",
+   "name": "Wonderhop",
+   "maker": null,
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Four daily games of seven questions: aim for the most common, rarest, oldest or newest answer.",
+   "play_time": "2-5 min",
+   "free": "free daily game, paid extras on the official site",
+   "account": "no account needed",
+   "official_url": "https://wonderhop.io/",
+   "page_url": "https://dlecharts.com/games/wonderhop",
+   "chart": {
+    "this_week_rank": 5,
+    "peak_rank": 5,
+    "weeks_on_chart": 6,
+    "first_charted": "2026-11-16"
+   }
+  },
+  {
+   "slug": "atless",
+   "name": "Atless",
+   "maker": "Trivia Gauntlet",
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Pick a reference city, then pin the named city as close as you can.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://trivia-gauntlet.com/atless",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 27,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-11-16"
+   }
+  },
+  {
+   "slug": "outlier-clipsie",
+   "name": "Eurillion",
+   "maker": "Clipsie",
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Answer each prompt against the clock. Rare valid answers score more.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://clipsie.app/play/",
+   "page_url": "https://dlecharts.com/games/outlier-clipsie",
+   "chart": {
+    "this_week_rank": 11,
+    "peak_rank": 9,
+    "weeks_on_chart": 5,
+    "first_charted": "2026-11-23"
+   }
+  },
+  {
+   "slug": "jinxed",
+   "name": "Jinxed",
+   "maker": null,
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Give right answers that other players are unlikely to give too. Party rooms let friends play together.",
+   "play_time": "2-5 min",
+   "free": "free",
+   "account": "no account needed",
+   "official_url": "https://jinxed.party/",
+   "page_url": "https://dlecharts.com/games/jinxed",
+   "chart": {
+    "this_week_rank": 14,
+    "peak_rank": 14,
+    "weeks_on_chart": 5,
+    "first_charted": "2026-11-23"
+   }
+  },
+  {
+   "slug": "eraly",
+   "name": "Eraly",
+   "maker": null,
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Date seven events from history, 25 seconds each.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://eraly.io/",
+   "page_url": "https://dlecharts.com/games/eraly",
+   "chart": {
+    "this_week_rank": 19,
+    "peak_rank": 16,
+    "weeks_on_chart": 5,
+    "first_charted": "2026-11-23"
+   }
+  },
+  {
+   "slug": "cliffle",
+   "name": "Cliffle",
+   "maker": "kfudaman",
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Make one guess on each of seven top-10 lists and try to land near #10.",
+   "play_time": "2-5 min",
+   "free": "free",
+   "account": null,
+   "official_url": "https://cliffle.net/",
+   "page_url": "https://dlecharts.com/games/cliffle",
+   "chart": {
+    "this_week_rank": 15,
+    "peak_rank": 8,
+    "weeks_on_chart": 5,
+    "first_charted": "2026-11-23"
+   }
+  },
+  {
+   "slug": "far-fetched",
+   "name": "Far-Fetched",
+   "maker": null,
+   "category": "geography-games",
+   "category_name": "Geography",
+   "summary": "Decide if each headline is real or fake, then pin where the true ones happened.",
+   "play_time": "2-5 min",
+   "free": "free",
+   "account": "sign-in optional",
+   "official_url": "https://farfetchedgame.com/",
+   "page_url": "https://dlecharts.com/games/far-fetched",
+   "chart": {
+    "this_week_rank": 37,
+    "peak_rank": 24,
+    "weeks_on_chart": 5,
+    "first_charted": "2026-11-23"
+   }
+  },
+  {
+   "slug": "daily-game-train",
+   "name": "Daily Game Train",
+   "maker": "Nico",
+   "category": "logic-games",
+   "category_name": "Logic",
+   "summary": "A string of small word, route and logic puzzles, timed, with penalties for slips.",
+   "play_time": "2-5 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://www.dailygametrain.com/",
+   "page_url": null,
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 32,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-11-23"
+   }
+  },
+  {
+   "slug": "mayhex-babushka",
+   "name": "Babushka",
+   "maker": "mayhex.gg",
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Name something ranked higher each time to grow your stack of dolls.",
+   "play_time": "3 min",
+   "free": null,
+   "account": null,
+   "official_url": "https://mayhex.gg/babushka/",
+   "page_url": "https://dlecharts.com/games/mayhex-babushka",
+   "chart": {
+    "this_week_rank": 23,
+    "peak_rank": 19,
+    "weeks_on_chart": 4,
+    "first_charted": "2026-11-30"
+   }
+  },
+  {
+   "slug": "doctordle",
+   "name": "Doctordle",
+   "maker": null,
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Read a patient case and guess the diagnosis.",
+   "play_time": null,
+   "free": null,
+   "account": "sign-in optional",
+   "official_url": "https://doctordle.org/",
+   "page_url": "https://dlecharts.com/games/doctordle",
+   "chart": {
+    "this_week_rank": null,
+    "peak_rank": 28,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-12-07"
+   }
+  },
+  {
+   "slug": "marveldle",
+   "name": "Marveldle",
+   "maker": "Bernique",
+   "category": "fandom-games",
+   "category_name": "Fandom",
+   "summary": "Guess Marvel characters and use the hints to find today's hidden one.",
+   "play_time": null,
+   "free": null,
+   "account": null,
+   "official_url": "https://marveldle.com/menu",
+   "page_url": "https://dlecharts.com/games/marveldle",
+   "chart": {
+    "this_week_rank": 17,
+    "peak_rank": 17,
+    "weeks_on_chart": 3,
+    "first_charted": "2026-12-07"
+   }
+  },
+  {
+   "slug": "crease",
+   "name": "Crease",
+   "maker": "Blame Nick",
+   "category": "visual-games",
+   "category_name": "Visual",
+   "summary": "Fold the paper until it covers the dashed shape exactly.",
+   "play_time": null,
+   "free": "free",
+   "account": "no account needed",
+   "official_url": "https://blamenick.com/crease/",
+   "page_url": "https://dlecharts.com/games/crease",
+   "chart": {
+    "this_week_rank": 21,
+    "peak_rank": 21,
+    "weeks_on_chart": 3,
+    "first_charted": "2026-12-07"
+   }
+  },
+  {
+   "slug": "hooked",
+   "name": "Hooked",
+   "maker": "Moonshot Games",
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Name as many answers as you can in five categories, 30 seconds each. Rare answers count more.",
+   "play_time": "2-5 min",
+   "free": "free daily game, paid extras on the official site",
+   "account": null,
+   "official_url": "https://hookeddailygame.com/",
+   "page_url": "https://dlecharts.com/games/hooked",
+   "chart": {
+    "this_week_rank": 22,
+    "peak_rank": 22,
+    "weeks_on_chart": 3,
+    "first_charted": "2026-12-07"
+   }
+  },
+  {
+   "slug": "middle-word",
+   "name": "Middle Word",
+   "maker": "PZL Games",
+   "category": "word-games",
+   "category_name": "Words",
+   "summary": "Find the word that sits between two words in the alphabet, using distance hints.",
+   "play_time": null,
+   "free": "free",
+   "account": null,
+   "official_url": "https://pzlgames.com/games/middleword",
+   "page_url": "https://dlecharts.com/games/middle-word",
+   "chart": {
+    "this_week_rank": 26,
+    "peak_rank": 26,
+    "weeks_on_chart": 3,
+    "first_charted": "2026-12-07"
+   }
+  },
+  {
+   "slug": "variant-marvel",
+   "name": "Variant",
+   "maker": null,
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Name Marvel answers for each category. Rarer answers send you higher.",
+   "play_time": "2-5 min",
+   "free": "free daily game, paid extras on the official site",
+   "account": null,
+   "official_url": "https://variantdaily.com/",
+   "page_url": "https://dlecharts.com/games/variant-marvel",
+   "chart": {
+    "this_week_rank": 2,
+    "peak_rank": 2,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-12-14"
+   }
+  },
+  {
+   "slug": "boreen",
+   "name": "Boreen",
+   "maker": "Oisín McKnight",
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "An Irish trivia road trip: seven questions, and rarer right answers take you farther.",
+   "play_time": "2-5 min",
+   "free": "free",
+   "account": "no account needed",
+   "official_url": "https://boreen.ie/",
+   "page_url": "https://dlecharts.com/games/boreen",
+   "chart": {
+    "this_week_rank": 18,
+    "peak_rank": 18,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-12-14"
+   }
+  },
+  {
+   "slug": "spotle",
+   "name": "Spotle",
+   "maker": "Flatwhite Studios",
+   "category": "music-games",
+   "category_name": "Music",
+   "summary": "Find the mystery musician from a pool of 1,000 in ten guesses.",
+   "play_time": null,
+   "free": null,
+   "account": "sign-in optional",
+   "official_url": "https://spotle.io",
+   "page_url": "https://dlecharts.com/games/spotle",
+   "chart": {
+    "this_week_rank": 35,
+    "peak_rank": 35,
+    "weeks_on_chart": 2,
+    "first_charted": "2026-12-14"
+   }
+  },
+  {
+   "slug": "med-rare",
+   "name": "MedRare",
+   "maker": null,
+   "category": "other",
+   "category_name": "Other",
+   "summary": "Read each daily patient case, submit one medically valid answer, and go deeper into the body when your answer is rarer.",
+   "play_time": "2-5 min",
+   "free": "free daily game, paid extras on the official site",
+   "account": null,
+   "official_url": "https://medrare.io/",
+   "page_url": "https://dlecharts.com/games/med-rare",
+   "chart": {
+    "this_week_rank": 7,
+    "peak_rank": 7,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-12-21"
+   }
+  },
+  {
+   "slug": "minellion",
+   "name": "Minellion",
+   "maker": "Hydro",
+   "category": "fandom-games",
+   "category_name": "Fandom",
+   "summary": "Answer seven Minecraft prompts in 20 seconds each, aiming for correct answers that are rarer than the obvious picks.",
+   "play_time": "2-5 min",
+   "free": "free daily game, paid extras on the official site",
+   "account": "no account needed",
+   "official_url": "https://minellion.io/",
+   "page_url": "https://dlecharts.com/games/minellion",
+   "chart": {
+    "this_week_rank": 31,
+    "peak_rank": 31,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-12-21"
+   }
+  },
+  {
+   "slug": "kabloom",
+   "name": "Kabloom",
+   "maker": null,
+   "category": "trivia-games",
+   "category_name": "Trivia",
+   "summary": "Answer all seven trivia questions before time runs out, without using the same answer twice.",
+   "play_time": "2-5 min",
+   "free": "free daily game, paid extras on the official site",
+   "account": null,
+   "official_url": "https://kabloom.io/",
+   "page_url": "https://dlecharts.com/games/kabloom",
+   "chart": {
+    "this_week_rank": 32,
+    "peak_rank": 32,
+    "weeks_on_chart": 1,
+    "first_charted": "2026-12-21"
+   }
+  }
+ ]
+}

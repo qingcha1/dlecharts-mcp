@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.qingcha1/dlecharts-mcp",
+  "title": "DleCharts",
+  "description": "Daily games directory and weekly chart: list, search and look up Wordle-style daily games, with dlecharts.com page links.",
+  "websiteUrl": "https://dlecharts.com",
+  "repository": {
+    "url": "https://github.com/qingcha1/dlecharts-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.dlecharts.com/mcp"
+    }
+  ]
+}
