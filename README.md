@@ -4,6 +4,11 @@ A read-only remote MCP server for [DleCharts](https://dlecharts.com), a director
 
 ![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-2ea44f) ![License](https://img.shields.io/badge/license-MIT-blue) ![Auth](https://img.shields.io/badge/auth-none-lightgrey)
 
+[
+MCPMAILS.COM
+Listed on MCPMails
+](https://mcpmails.com/directory/dlecharts)
+
 **Remote URL:** `https://mcp.dlecharts.com/mcp` (Streamable HTTP, no API key)
 
 中文简介：DleCharts 是每日猜词、每日问答类小游戏的榜单与目录站。这个 MCP 让 AI 助手可以查询游戏列表、玩法简介、本周榜单位置，并返回 dlecharts.com 上对应的页面链接。只读，无需密钥，限流约每 IP 每分钟 60 次。
