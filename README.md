@@ -1,13 +1,13 @@
 # DleCharts MCP
 
-A read-only remote MCP server for [DleCharts](https://dlecharts.com), a directory and weekly chart of daily browser games (Wordle-style puzzles, trivia, geography, logic and more). Ask your AI assistant what to play today, look up a game, or get the link to build a shareable "My chart".
-
-![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-2ea44f) ![License](https://img.shields.io/badge/license-MIT-blue) ![Auth](https://img.shields.io/badge/auth-none-lightgrey)
-
 [
 MCPMAILS.COM
 Listed on MCPMails
 ](https://mcpmails.com/directory/dlecharts)
+
+A read-only remote MCP server for [DleCharts](https://dlecharts.com), a directory and weekly chart of daily browser games (Wordle-style puzzles, trivia, geography, logic and more). Ask your AI assistant what to play today, look up a game, or get the link to build a shareable "My chart".
+
+![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-2ea44f) ![License](https://img.shields.io/badge/license-MIT-blue) ![Auth](https://img.shields.io/badge/auth-none-lightgrey)
 
 **Remote URL:** `https://mcp.dlecharts.com/mcp` (Streamable HTTP, no API key)
 
