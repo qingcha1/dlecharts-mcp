@@ -1,9 +1,6 @@
 # DleCharts MCP
 
-[
-MCPMAILS.COM
-Listed on MCPMails
-](https://mcpmails.com/directory/dlecharts)
+[![Listed on MCPMails](https://mcpmails.com/directory/badge/dlecharts.svg)](https://mcpmails.com/directory/dlecharts)
 
 A read-only remote MCP server for [DleCharts](https://dlecharts.com), a directory and weekly chart of daily browser games (Wordle-style puzzles, trivia, geography, logic and more). Ask your AI assistant what to play today, look up a game, or get the link to build a shareable "My chart".
 
